@@ -935,7 +935,7 @@ export function layoutPlatform(
           colors.isDark,
         );
         if (bus.label) {
-          addBusLabel(elements, p, bus.label, srcX, branchRailY - 14, colors, nodeMap);
+          addBusLabel(elements, p, bus.label, srcX, branchRailY, colors);
         }
         continue;
       } else {
@@ -967,15 +967,7 @@ export function layoutPlatform(
         }
 
         if (bus.label) {
-          addBusLabel(
-            elements,
-            p,
-            bus.label,
-            railX + 30,
-            (src.right.y + minY) / 2,
-            colors,
-            nodeMap,
-          );
+          addBusLabel(elements, p, bus.label, railX, (src.right.y + minY) / 2, colors);
         }
         continue;
       }
@@ -999,7 +991,7 @@ export function layoutPlatform(
       );
       addTokenBead(elements, p, tokenShape, cdcX, (connY1 + connY2) / 2, tokenColor, colors.isDark);
       if (bus.label) {
-        addBusLabel(elements, p, bus.label, cdcX, (connY1 + connY2) / 2, colors, nodeMap);
+        addBusLabel(elements, p, bus.label, cdcX, (connY1 + connY2) / 2, colors);
       }
       continue;
     }
@@ -1013,8 +1005,21 @@ export function layoutPlatform(
 
       if (minTgtX > maxSrcX) {
         const gutterW = minTgtX - maxSrcX;
-        const railGatherX = maxSrcX + gutterW * 0.35;
-        const railDistributeX = minTgtX - gutterW * 0.35;
+        let railGatherX = maxSrcX + gutterW * 0.35;
+        let railDistributeX = minTgtX - gutterW * 0.35;
+
+        // The label badge floats over the bridge between the two rails; widen
+        // the rail separation when needed so the badge never covers a rail.
+        if (bus.label) {
+          const badgeW = busBadgeWidth(bus.label);
+          const midX = (maxSrcX + minTgtX) / 2;
+          const gather = Math.max(maxSrcX + 14, midX - badgeW / 2 - 12);
+          const distribute = Math.min(minTgtX - 14, midX + badgeW / 2 + 12);
+          if (distribute - gather >= badgeW + 20) {
+            railGatherX = gather;
+            railDistributeX = distribute;
+          }
+        }
 
         const sourceYs = fromNodes.map((s) => s.right.y);
         const targetYs = toNodes.map((t) => t.left.y);
@@ -1050,10 +1055,13 @@ export function layoutPlatform(
           }
         }
 
-        // 2. Gathering vertical trunk
+        // 2. Gathering vertical trunk (spans every stub tip plus the bridge)
+        const srcTips = sourceYs.map((cy) =>
+          cy < bridgeY ? cy + 8 : cy > bridgeY ? cy - 8 : cy,
+        );
         elements.push(
           p.path(
-            `M ${railGatherX} ${Math.min(minSrcY, bridgeY) + 8} V ${Math.max(maxSrcY, bridgeY) - 8}`,
+            `M ${railGatherX} ${Math.min(bridgeY, ...srcTips)} V ${Math.max(bridgeY, ...srcTips)}`,
             colors.busLine,
             colors.busLineWidth,
           ),
@@ -1069,10 +1077,13 @@ export function layoutPlatform(
           ),
         );
 
-        // 4. Distribution vertical trunk
+        // 4. Distribution vertical trunk (spans every stub tip plus the bridge)
+        const tgtTips = targetYs.map((sy) =>
+          sy < bridgeY ? sy + 8 : sy > bridgeY ? sy - 8 : sy,
+        );
         elements.push(
           p.path(
-            `M ${railDistributeX} ${Math.min(minTgtY, bridgeY) + 8} V ${Math.max(maxTgtY, bridgeY) - 8}`,
+            `M ${railDistributeX} ${Math.min(bridgeY, ...tgtTips)} V ${Math.max(bridgeY, ...tgtTips)}`,
             colors.busLine,
             colors.busLineWidth,
           ),
@@ -1146,9 +1157,8 @@ export function layoutPlatform(
             p,
             bus.label,
             (railGatherX + railDistributeX) / 2,
-            bridgeY - 14,
+            bridgeY,
             colors,
-            nodeMap,
           );
         }
         continue;
@@ -1178,8 +1188,6 @@ export function layoutPlatform(
           : maxSrcX + (targetX - maxSrcX) * 0.45;
 
       const sourceYs = fromNodes.map((c) => c.right.y);
-      const minY = Math.min(...sourceYs);
-      const maxY = Math.max(...sourceYs);
 
       for (const cy of sourceYs) {
         if (cy < targetY) {
@@ -1205,13 +1213,28 @@ export function layoutPlatform(
         }
       }
 
-      // Vertical trunk
+      // Vertical trunk — spans every stub tip and the ingress junction so the
+      // gather never shows gaps or dangling stub ends.
+      const tips = sourceYs.map((cy) => (cy < targetY ? cy + 8 : cy > targetY ? cy - 8 : cy));
+      const hasLevelStub = tips.some((t) => Math.abs(t - targetY) < 0.5);
+      const trunkTop = Math.min(targetY, ...tips);
+      const trunkBottom = Math.max(targetY, ...tips);
+      const cornerTop = !hasLevelStub && targetY <= trunkTop + 0.01;
+      const cornerBottom = !hasLevelStub && targetY >= trunkBottom - 0.01;
       elements.push(
-        p.path(`M ${railX} ${minY + 8} V ${maxY - 8}`, colors.busLine, colors.busLineWidth),
+        p.path(
+          `M ${railX} ${cornerTop ? targetY + 8 : trunkTop} V ${cornerBottom ? targetY - 8 : trunkBottom}`,
+          colors.busLine,
+          colors.busLineWidth,
+        ),
       );
 
-      // Main ingress trunk line into target
-      const ingressPath = `M ${railX} ${targetY} L ${targetX} ${targetY}`;
+      // Main ingress trunk line into target (rounded bend where it corners)
+      const ingressPath = cornerBottom
+        ? `M ${railX} ${targetY - 8} Q ${railX} ${targetY} ${railX + 8} ${targetY} H ${targetX}`
+        : cornerTop
+          ? `M ${railX} ${targetY + 8} Q ${railX} ${targetY} ${railX + 8} ${targetY} H ${targetX}`
+          : `M ${railX} ${targetY} L ${targetX} ${targetY}`;
       elements.push(
         p.path(ingressPath, colors.busLine, colors.busLineWidth, {
           ...(isAnim ? { animated: anim } : {}),
@@ -1232,7 +1255,7 @@ export function layoutPlatform(
       addTokenBead(elements, p, b2.shape, railX + 54, targetY, b2.color, colors.isDark);
 
       if (bus.label) {
-        addBusLabel(elements, p, bus.label, (railX + targetX) / 2, targetY - 14, colors, nodeMap);
+        addBusLabel(elements, p, bus.label, (railX + targetX) / 2, targetY, colors);
       }
       continue;
     }
@@ -1254,21 +1277,34 @@ export function layoutPlatform(
           ? minTgtX - 35
           : exitX + (minTgtX - exitX) * 0.5;
 
-      // Main trunk
-      const egressPath = `M ${exitX} ${startY} L ${railX} ${startY}`;
+      const targetYs = toNodes.map((c) => c.left.y);
+      const tips = targetYs.map((sy) => (sy < startY ? sy + 8 : sy > startY ? sy - 8 : sy));
+      const hasLevelStub = tips.some((t) => Math.abs(t - startY) < 0.5);
+      const trunkTop = Math.min(startY, ...tips);
+      const trunkBottom = Math.max(startY, ...tips);
+      const cornerTop = !hasLevelStub && startY <= trunkTop + 0.01;
+      const cornerBottom = !hasLevelStub && startY >= trunkBottom - 0.01;
+
+      // Main trunk (rounded bend where it corners into the rail)
+      const egressPath = cornerBottom
+        ? `M ${exitX} ${startY} H ${railX - 8} Q ${railX} ${startY} ${railX} ${startY - 8}`
+        : cornerTop
+          ? `M ${exitX} ${startY} H ${railX - 8} Q ${railX} ${startY} ${railX} ${startY + 8}`
+          : `M ${exitX} ${startY} L ${railX} ${startY}`;
       elements.push(
         p.path(egressPath, colors.busLine, colors.busLineWidth, {
           ...(isAnim ? { animated: anim } : {}),
         }),
       );
 
-      const targetYs = toNodes.map((c) => c.left.y);
-      const minY = Math.min(...targetYs);
-      const maxY = Math.max(...targetYs);
-
-      // Vertical trunk
+      // Vertical trunk — spans every stub tip and the egress junction so the
+      // distribution never shows gaps or dangling stub ends.
       elements.push(
-        p.path(`M ${railX} ${minY + 8} V ${maxY - 8}`, colors.busLine, colors.busLineWidth),
+        p.path(
+          `M ${railX} ${cornerTop ? startY + 8 : trunkTop} V ${cornerBottom ? startY - 8 : trunkBottom}`,
+          colors.busLine,
+          colors.busLineWidth,
+        ),
       );
 
       // Fan-out stubs with rounded corners
@@ -1309,7 +1345,7 @@ export function layoutPlatform(
         addTokenBead(elements, p, b1.shape, railX + 18, targetYs[2]!, b1.color, colors.isDark);
 
       if (bus.label) {
-        addBusLabel(elements, p, bus.label, (exitX + railX) / 2, startY - 14, colors, nodeMap);
+        addBusLabel(elements, p, bus.label, (exitX + railX) / 2, startY, colors);
       }
       continue;
     }
@@ -1380,7 +1416,7 @@ export function layoutPlatform(
             colors.isDark,
           );
           if (bus.label) {
-            addBusLabel(elements, p, bus.label, (g1X + g2X) / 2, bypassY - 14, colors, nodeMap);
+            addBusLabel(elements, p, bus.label, (g1X + g2X) / 2, bypassY, colors);
           }
           continue;
         }
@@ -1421,9 +1457,8 @@ export function layoutPlatform(
             p,
             bus.label,
             (src.right.x + tgt.left.x) / 2,
-            (src.right.y + tgt.left.y) / 2 - 14,
+            (src.right.y + tgt.left.y) / 2,
             colors,
-            nodeMap,
           );
         }
       }
@@ -1442,6 +1477,134 @@ export function layoutPlatform(
 
 // ─── Helpers ──────────────────────────────────────────────────────────────────
 
+/** Visible gap kept between a bus label badge and any wire, bead, or card. */
+const BADGE_CLEARANCE = 3.5;
+
+function rectsOverlap(a: Rect, b: Rect): boolean {
+  return (
+    a.x < b.x + b.width && a.x + a.width > b.x && a.y < b.y + b.height && a.y + a.height > b.y
+  );
+}
+
+/**
+ * Bounding boxes for one SVG path's line segments. Curves are boxed
+ * conservatively (control points included plus a small slack), so a badge that
+ * clears these boxes clears the painted stroke.
+ */
+export function pathObstacleBoxes(d: string, inflate: number): Rect[] {
+  const out: Rect[] = [];
+  const tokens = d.trim().split(/[\s,]+/);
+  const num = (i: number): number => Number(tokens[i]);
+  const seg = (x1: number, y1: number, x2: number, y2: number, extra = 0): void => {
+    const g = inflate + extra;
+    out.push({
+      x: Math.min(x1, x2) - g,
+      y: Math.min(y1, y2) - g,
+      width: Math.abs(x2 - x1) + 2 * g,
+      height: Math.abs(y2 - y1) + 2 * g,
+    });
+  };
+  let i = 0;
+  let cx = 0;
+  let cy = 0;
+  while (i < tokens.length) {
+    const cmd = tokens[i++];
+    if (cmd === 'M') {
+      cx = num(i++);
+      cy = num(i++);
+    } else if (cmd === 'L') {
+      const x = num(i++);
+      const y = num(i++);
+      seg(cx, cy, x, y);
+      cx = x;
+      cy = y;
+    } else if (cmd === 'H') {
+      const x = num(i++);
+      seg(cx, cy, x, cy);
+      cx = x;
+    } else if (cmd === 'V') {
+      const y = num(i++);
+      seg(cx, cy, cx, y);
+      cy = y;
+    } else if (cmd === 'Q') {
+      const qx = num(i++);
+      const qy = num(i++);
+      const x = num(i++);
+      const y = num(i++);
+      seg(cx, cy, qx, qy, 1.5);
+      seg(qx, qy, x, y, 1.5);
+      cx = x;
+      cy = y;
+    } else if (cmd === 'C') {
+      const x1 = num(i++);
+      const y1 = num(i++);
+      const x2 = num(i++);
+      const y2 = num(i++);
+      const x = num(i++);
+      const y = num(i++);
+      seg(cx, cy, x1, y1, 1.5);
+      seg(x1, y1, x2, y2, 1.5);
+      seg(x2, y2, x, y, 1.5);
+      cx = x;
+      cy = y;
+    } else if (cmd === 'A') {
+      const x = num(i + 5);
+      const y = num(i + 6);
+      i += 7;
+      seg(cx, cy, x, y, 1.5);
+      cx = x;
+      cy = y;
+    } else if (cmd === 'Z' || cmd === 'z') {
+      // Closed shape — nothing to add.
+    } else {
+      // Unknown command: stop rather than desynchronize the parser.
+      break;
+    }
+  }
+  return out;
+}
+
+/**
+ * Obstacle boxes for every wire, bead, card, and badge drawn so far. Large
+ * enclosing boxes and canvas backgrounds are skipped — badges may straddle
+ * container frames, matching historical behaviour.
+ */
+export function collectObstacles(
+  elements: readonly SceneElement[],
+  margin = BADGE_CLEARANCE,
+): Rect[] {
+  const out: Rect[] = [];
+  for (const el of elements) {
+    if (el.type === 'rect') {
+      const b = el.bounds;
+      if (b.width > 220 && b.height > 85) continue;
+      const g = el.strokeWidth / 2 + margin;
+      out.push({ x: b.x - g, y: b.y - g, width: b.width + 2 * g, height: b.height + 2 * g });
+    } else if (el.type === 'circle') {
+      const g = el.radius + el.strokeWidth / 2 + margin;
+      out.push({ x: el.center.x - g, y: el.center.y - g, width: 2 * g, height: 2 * g });
+    } else if (el.type === 'path') {
+      out.push(...pathObstacleBoxes(el.d, el.strokeWidth / 2 + margin));
+    }
+  }
+  return out;
+}
+
+function busBadgeWidth(text: string): number {
+  const padH = 8;
+  const charWidth = 6.4;
+  return Math.max(36, text.length * charWidth + padH * 2);
+}
+
+/**
+ * Place a bus label badge near the point (x, y) on the wire it labels.
+ *
+ * The badge is opaque, so it must never sit on top of a connector: a wire
+ * disappearing behind a badge reads as a cut line and makes the badge borders
+ * look broken. Candidates are tried nearest-first — floating just above the
+ * wire (the design default), mirrored below it, then slid sideways clear of
+ * vertical rails — and the first position that touches nothing wins.
+ */
 function addBusLabel(
   elements: SceneElement[],
   p: ReturnType<typeof pen>,
@@ -1449,50 +1612,53 @@ function addBusLabel(
   x: number,
   y: number,
   colors: ReturnType<typeof resolvePlatformColors>,
-  nodeMap?: Map<string, PlacedNode>,
 ) {
-  const padH = 8;
-  const charWidth = 6.4;
-  const badgeW = Math.max(36, text.length * charWidth + padH * 2);
+  const badgeW = busBadgeWidth(text);
   const badgeH = 18;
 
-  let safeX = x;
-  let safeY = y;
+  const obstacles = collectObstacles(elements);
+  const blocked = (cx: number, cy: number): boolean => {
+    const r: Rect = { x: cx - badgeW / 2, y: cy - badgeH / 2, width: badgeW, height: badgeH };
+    return obstacles.some((o) => rectsOverlap(r, o));
+  };
 
-  if (nodeMap) {
-    for (const node of nodeMap.values()) {
-      // Ignore large enclosing boxes (cards have width <= 220 and height <= 85)
-      if (node.bounds.width > 220 || node.bounds.height > 85) continue;
-      const b = node.bounds;
-      const rx = safeX - badgeW / 2;
-      const ry = safeY - badgeH / 2;
-      // Check AABB overlap with card
-      if (
-        rx < b.x + b.width + 4 &&
-        rx + badgeW > b.x - 4 &&
-        ry < b.y + b.height + 4 &&
-        ry + badgeH > b.y - 4
-      ) {
-        // Shift safeY outside card bounds vertically
-        if (safeY <= b.y + b.height / 2) {
-          safeY = b.y - badgeH / 2 - 4;
-        } else {
-          safeY = b.y + b.height + badgeH / 2 + 4;
-        }
-      }
+  const candidates: Point[] = [];
+  for (const dy of [-20, 20, -34, 34]) {
+    for (const dx of [
+      0,
+      -(badgeW / 2 + 14),
+      badgeW / 2 + 14,
+      -(badgeW / 2 + 28),
+      badgeW / 2 + 28,
+    ]) {
+      candidates.push({ x: x + dx, y: y + dy });
     }
   }
+  // Last resorts: above / below the local wire bundle (thin obstacles only,
+  // so card frames do not drag the badge into unrelated space).
+  const bundle = obstacles.filter(
+    (o) => o.width <= 20 && o.x < x + badgeW && o.x + o.width > x - badgeW,
+  );
+  if (bundle.length > 0) {
+    const minY = Math.min(...bundle.map((o) => o.y));
+    const maxY = Math.max(...bundle.map((o) => o.y + o.height));
+    candidates.push({ x, y: minY - badgeH / 2 - BADGE_CLEARANCE });
+    candidates.push({ x, y: maxY + badgeH / 2 + BADGE_CLEARANCE });
+  }
 
-  const rx = safeX - badgeW / 2;
-  const ry = safeY - badgeH / 2;
+  const spot = candidates.find((c) => !blocked(c.x, c.y)) ?? { x, y: y - 20 };
 
   elements.push(
-    p.rect({ x: rx, y: ry, width: badgeW, height: badgeH }, colors.cardBg, colors.cardBorder, 1.2, {
-      rx: 4,
-    }),
+    p.rect(
+      { x: spot.x - badgeW / 2, y: spot.y - badgeH / 2, width: badgeW, height: badgeH },
+      colors.cardBg,
+      colors.cardBorder,
+      1.2,
+      { rx: 4 },
+    ),
   );
   elements.push(
-    p.text(text, safeX, safeY + 3.5, 9.5, colors.cardTitle, {
+    p.text(text, spot.x, spot.y + 3.5, 9.5, colors.cardTitle, {
       weight: 'bold',
       anchor: 'middle',
     }),

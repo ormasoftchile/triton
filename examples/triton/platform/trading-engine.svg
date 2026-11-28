@@ -183,6 +183,6 @@ OTHER DEALINGS IN THE FONT SOFTWARE. */
   <rect x="313" y="408" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
   <circle cx="337" cy="412" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
   <circle cx="349" cy="412" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
-  <rect x="326.75" y="389" width="176" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
-  <text x="414.75" y="401.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">TCP / SBE Binary Protocol</text>
+  <rect x="326.75" y="383" width="176" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
+  <text x="414.75" y="395.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">TCP / SBE Binary Protocol</text>
 </svg>

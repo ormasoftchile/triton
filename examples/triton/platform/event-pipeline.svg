@@ -162,19 +162,19 @@ OTHER DEALINGS IN THE FONT SOFTWARE. */
   <path d="M 245 234 H 272 Q 280 234 280 242" stroke="#334155" stroke-width="1.6" fill="none" />
   <path d="M 245 294 H 272 Q 280 294 280 286" stroke="#334155" stroke-width="1.6" fill="none" />
   <path d="M 245 354 H 272 Q 280 354 280 346" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 280 242 V 346" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 280 238 L 425.5 238" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 280 246 V 346" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 280 246 Q 280 238 288 238 H 425.5" stroke="#334155" stroke-width="1.6" fill="none" />
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" rotate="auto" path="M 280 238 L 425.5 238"/>
+    <animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" rotate="auto" path="M 280 246 Q 280 238 288 238 H 425.5"/>
   </circle>
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="-0.6s" repeatCount="indefinite" rotate="auto" path="M 280 238 L 425.5 238"/>
+    <animateMotion dur="2.4s" begin="-0.6s" repeatCount="indefinite" rotate="auto" path="M 280 246 Q 280 238 288 238 H 425.5"/>
   </circle>
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" rotate="auto" path="M 280 238 L 425.5 238"/>
+    <animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" rotate="auto" path="M 280 246 Q 280 238 288 238 H 425.5"/>
   </circle>
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="-1.8s" repeatCount="indefinite" rotate="auto" path="M 280 238 L 425.5 238"/>
+    <animateMotion dur="2.4s" begin="-1.8s" repeatCount="indefinite" rotate="auto" path="M 280 246 Q 280 238 288 238 H 425.5"/>
   </circle>
   <rect x="241" y="230" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
   <circle cx="245" cy="294" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
@@ -182,8 +182,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE. */
   <rect x="298" y="234" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
   <circle cx="322" cy="238" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
   <circle cx="334" cy="238" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
-  <rect x="303.15" y="215" width="99.2" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
-  <text x="352.75" y="227.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">Syslog &amp; MQTT</text>
+  <rect x="303.15" y="209" width="99.2" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
+  <text x="352.75" y="221.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">Syslog &amp; MQTT</text>
   <path d="M 635.5 238 L 820 238" stroke="#334155" stroke-width="1.6" fill="none" />
   <circle r="3.2" fill="#334155" opacity="0.9">
     <animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" rotate="auto" path="M 635.5 238 L 820 238"/>
@@ -197,20 +197,20 @@ OTHER DEALINGS IN THE FONT SOFTWARE. */
   <circle r="3.2" fill="#334155" opacity="0.9">
     <animateMotion dur="2.4s" begin="-1.8s" repeatCount="indefinite" rotate="auto" path="M 635.5 238 L 820 238"/>
   </circle>
-  <path d="M 820 246 V 298" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 820 238 V 298" stroke="#334155" stroke-width="1.6" fill="none" />
   <path d="M 820 238 H 855" stroke="#334155" stroke-width="1.6" fill="none" />
   <path d="M 820 298 Q 820 306 828 306 H 855" stroke="#334155" stroke-width="1.6" fill="none" />
   <circle cx="655.5" cy="238" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
   <rect x="665.5" y="234" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
   <rect x="679.5" y="234" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
   <circle cx="838" cy="306" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
-  <rect x="658.95" y="215" width="137.60000000000002" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
-  <text x="727.75" y="227.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">Partition Consumers</text>
-  <path d="M 1065 238 H 1147.475 Q 1155.475 238 1155.475 246" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1065 306 H 1147.475 Q 1155.475 306 1155.475 298" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1155.475 246 V 298" stroke="#334155" stroke-width="1.6" fill="none" />
+  <rect x="658.95" y="209" width="137.60000000000002" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
+  <text x="727.75" y="221.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">Partition Consumers</text>
+  <path d="M 1065 238 H 1086.25 Q 1094.25 238 1094.25 246" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1065 306 H 1086.25 Q 1094.25 306 1094.25 298" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1094.25 246 V 298" stroke="#334155" stroke-width="1.6" fill="none" />
   <defs>
-    <linearGradient id="triton-flow-1somym0" gradientUnits="userSpaceOnUse" x1="1155.475" y1="289" x2="1233.025" y2="289">
+    <linearGradient id="triton-flow-1r9twyg" gradientUnits="userSpaceOnUse" x1="1094.25" y1="289" x2="1294.25" y2="289">
       <stop offset="0%" stop-color="#334155" stop-opacity="0.75"/>
       <stop offset="20%" stop-color="#334155" stop-opacity="0.85">
         <animate attributeName="offset" values="0%;60%;100%" dur="1.6s" repeatCount="indefinite"/>
@@ -224,17 +224,17 @@ OTHER DEALINGS IN THE FONT SOFTWARE. */
       <stop offset="100%" stop-color="#334155" stop-opacity="0.75"/>
     </linearGradient>
   </defs>
-  <path d="M 1155.475 289 L 1233.025 289" stroke="url(#triton-flow-1somym0)" stroke-width="1.6" fill="none" />
-  <path d="M 1233.025 246 V 366" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1233.025 246 Q 1233.025 238 1241.025 238 H 1323.5" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1233.025 298 Q 1233.025 306 1241.025 306 H 1323.5" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1233.025 366 Q 1233.025 374 1241.025 374 H 1323.5" stroke="#334155" stroke-width="1.6" fill="none" />
-  <rect x="1126.475" y="234" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
-  <circle cx="1130.475" cy="306" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
+  <path d="M 1094.25 289 L 1294.25 289" stroke="url(#triton-flow-1r9twyg)" stroke-width="1.6" fill="none" />
+  <path d="M 1294.25 246 V 366" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1294.25 246 Q 1294.25 238 1302.25 238 H 1323.5" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1294.25 298 Q 1294.25 306 1302.25 306 H 1323.5" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1294.25 366 Q 1294.25 374 1302.25 374 H 1323.5" stroke="#334155" stroke-width="1.6" fill="none" />
+  <rect x="1065.25" y="234" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
+  <circle cx="1069.25" cy="306" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
   <path d="M 1194.25 284 L 1199.25 289 L 1194.25 294 L 1189.25 289 Z" stroke="#6d28d9" stroke-width="1.2" fill="#8b5cf6" />
-  <circle cx="1258.025" cy="238" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
-  <rect x="1254.025" y="302" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
-  <circle cx="1258.025" cy="374" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
-  <rect x="1106.25" y="266" width="176" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
-  <text x="1194.25" y="278.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">Feature Vectors / Parquet</text>
+  <circle cx="1319.25" cy="238" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
+  <rect x="1315.25" y="302" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
+  <circle cx="1319.25" cy="374" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
+  <rect x="1106.25" y="260" width="176" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
+  <text x="1194.25" y="272.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">Feature Vectors / Parquet</text>
 </svg>
