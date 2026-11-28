@@ -191,111 +191,111 @@ OTHER DEALINGS IN THE FONT SOFTWARE. */
   <path d="M 1736.5 370 V 378 L 1743.5 382 V 374 M 1750.5 370 V 378 L 1743.5 382" stroke="#20282B" stroke-width="1.2" fill="none" />
   <text x="1760.5" y="371" font-size="12" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" font-weight="bold">S3 Data Lake</text>
   <text x="1760.5" y="387" font-size="10.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#576567">Object Store &amp; Cold Archive</text>
-  <path d="M 260 238 H 319.725 Q 327.725 238 327.725 246" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 260 306 H 319.725 Q 327.725 306 327.725 298" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 260 374 H 319.725 Q 327.725 374 327.725 366" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 327.725 246 V 366" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 327.725 289 L 385.775 289" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 260 238 H 280.75 Q 288.75 238 288.75 246" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 260 306 H 280.75 Q 288.75 306 288.75 298" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 260 374 H 280.75 Q 288.75 374 288.75 366" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 288.75 246 V 366" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 288.75 289 L 424.75 289" stroke="#334155" stroke-width="1.6" fill="none" />
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" rotate="auto" path="M 327.725 289 L 385.775 289"/>
+    <animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" rotate="auto" path="M 288.75 289 L 424.75 289"/>
   </circle>
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="-0.6s" repeatCount="indefinite" rotate="auto" path="M 327.725 289 L 385.775 289"/>
+    <animateMotion dur="2.4s" begin="-0.6s" repeatCount="indefinite" rotate="auto" path="M 288.75 289 L 424.75 289"/>
   </circle>
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" rotate="auto" path="M 327.725 289 L 385.775 289"/>
+    <animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" rotate="auto" path="M 288.75 289 L 424.75 289"/>
   </circle>
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="-1.8s" repeatCount="indefinite" rotate="auto" path="M 327.725 289 L 385.775 289"/>
+    <animateMotion dur="2.4s" begin="-1.8s" repeatCount="indefinite" rotate="auto" path="M 288.75 289 L 424.75 289"/>
   </circle>
-  <path d="M 385.775 246 V 298" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 385.775 246 Q 385.775 238 393.775 238 H 453.5" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 385.775 298 Q 385.775 306 393.775 306 H 453.5" stroke="#334155" stroke-width="1.6" fill="none" />
-  <rect x="298.725" y="234" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
-  <circle cx="302.725" cy="306" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
-  <rect x="298.725" y="370" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
+  <path d="M 424.75 246 V 298" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 424.75 246 Q 424.75 238 432.75 238 H 453.5" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 424.75 298 Q 424.75 306 432.75 306 H 453.5" stroke="#334155" stroke-width="1.6" fill="none" />
+  <rect x="259.75" y="234" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
+  <circle cx="263.75" cy="306" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
+  <rect x="259.75" y="370" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
   <path d="M 356.75 284 L 361.75 289 L 356.75 294 L 351.75 289 Z" stroke="#6d28d9" stroke-width="1.2" fill="#8b5cf6" />
-  <circle cx="410.775" cy="238" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
-  <rect x="406.775" y="302" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
-  <rect x="300.75" y="266" width="112" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
-  <text x="356.75" y="278.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">HTTPS / TLS 1.3</text>
-  <path d="M 663.5 238 H 714.125 Q 722.125 238 722.125 246" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 663.5 306 H 722.125" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 722.125 246 V 298" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 722.125 306 L 772.375 306" stroke="#334155" stroke-width="1.6" fill="none" />
+  <circle cx="449.75" cy="238" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
+  <rect x="445.75" y="302" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
+  <rect x="300.75" y="260" width="112" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
+  <text x="356.75" y="272.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">HTTPS / TLS 1.3</text>
+  <path d="M 663.5 238 H 684.05 Q 692.05 238 692.05 246" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 663.5 306 H 692.05" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 692.05 246 V 306" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 692.05 306 L 802.45 306" stroke="#334155" stroke-width="1.6" fill="none" />
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" rotate="auto" path="M 722.125 306 L 772.375 306"/>
+    <animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" rotate="auto" path="M 692.05 306 L 802.45 306"/>
   </circle>
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="-0.6s" repeatCount="indefinite" rotate="auto" path="M 722.125 306 L 772.375 306"/>
+    <animateMotion dur="2.4s" begin="-0.6s" repeatCount="indefinite" rotate="auto" path="M 692.05 306 L 802.45 306"/>
   </circle>
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" rotate="auto" path="M 722.125 306 L 772.375 306"/>
+    <animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" rotate="auto" path="M 692.05 306 L 802.45 306"/>
   </circle>
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="-1.8s" repeatCount="indefinite" rotate="auto" path="M 722.125 306 L 772.375 306"/>
+    <animateMotion dur="2.4s" begin="-1.8s" repeatCount="indefinite" rotate="auto" path="M 692.05 306 L 802.45 306"/>
   </circle>
-  <path d="M 772.375 246 V 434" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 772.375 246 Q 772.375 238 780.375 238 H 831" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 772.375 306 H 831" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 772.375 366 Q 772.375 374 780.375 374 H 831" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 772.375 434 Q 772.375 442 780.375 442 H 831" stroke="#334155" stroke-width="1.6" fill="none" />
-  <rect x="693.125" y="234" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
-  <circle cx="697.125" cy="306" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
+  <path d="M 802.45 246 V 434" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 802.45 246 Q 802.45 238 810.45 238 H 831" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 802.45 306 H 831" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 802.45 366 Q 802.45 374 810.45 374 H 831" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 802.45 434 Q 802.45 442 810.45 442 H 831" stroke="#334155" stroke-width="1.6" fill="none" />
+  <rect x="663.05" y="234" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
+  <circle cx="667.05" cy="306" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
   <path d="M 747.25 301 L 752.25 306 L 747.25 311 L 742.25 306 Z" stroke="#6d28d9" stroke-width="1.2" fill="#8b5cf6" />
-  <circle cx="797.375" cy="238" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
-  <rect x="793.375" y="302" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
-  <circle cx="797.375" cy="374" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
-  <rect x="793.375" y="438" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
-  <rect x="704.05" y="283" width="86.4" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
-  <text x="747.25" y="295.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">mTLS / gRPC</text>
-  <path d="M 1041 238 H 1107.55 Q 1115.55 238 1115.55 246" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1041 306 H 1115.55" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1041 374 H 1107.55 Q 1115.55 374 1115.55 366" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1041 442 H 1107.55 Q 1115.55 442 1115.55 434" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1115.55 246 V 434" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1115.55 306 L 1179.45 306" stroke="#334155" stroke-width="1.6" fill="none" />
+  <circle cx="827.45" cy="238" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
+  <rect x="823.45" y="302" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
+  <circle cx="827.45" cy="374" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
+  <rect x="823.45" y="438" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
+  <rect x="704.05" y="277" width="86.4" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
+  <text x="747.25" y="289.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">mTLS / gRPC</text>
+  <path d="M 1041 238 H 1061.9 Q 1069.9 238 1069.9 246" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1041 306 H 1069.9" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1041 374 H 1061.9 Q 1069.9 374 1069.9 366" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1041 442 H 1061.9 Q 1069.9 442 1069.9 434" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1069.9 246 V 434" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1069.9 306 L 1225.1 306" stroke="#334155" stroke-width="1.6" fill="none" />
   <circle r="4" fill="#334155">
-    <animateMotion dur="1.6s" begin="0s" repeatCount="indefinite" rotate="auto" path="M 1115.55 306 L 1179.45 306"/>
+    <animateMotion dur="1.6s" begin="0s" repeatCount="indefinite" rotate="auto" path="M 1069.9 306 L 1225.1 306"/>
   </circle>
-  <path d="M 1179.45 246 V 298" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1179.45 246 Q 1179.45 238 1187.45 238 H 1254" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1179.45 306 H 1254" stroke="#334155" stroke-width="1.6" fill="none" />
-  <rect x="1086.55" y="234" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
-  <circle cx="1090.55" cy="306" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
-  <rect x="1086.55" y="370" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
-  <circle cx="1090.55" cy="442" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
+  <path d="M 1225.1 246 V 306" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1225.1 246 Q 1225.1 238 1233.1 238 H 1254" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1225.1 306 H 1254" stroke="#334155" stroke-width="1.6" fill="none" />
+  <rect x="1040.9" y="234" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
+  <circle cx="1044.9" cy="306" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
+  <rect x="1040.9" y="370" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
+  <circle cx="1044.9" cy="442" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
   <path d="M 1147.5 301 L 1152.5 306 L 1147.5 311 L 1142.5 306 Z" stroke="#6d28d9" stroke-width="1.2" fill="#8b5cf6" />
-  <circle cx="1204.45" cy="238" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
-  <rect x="1200.45" y="302" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
-  <rect x="1081.9" y="283" width="131.2" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
-  <text x="1147.5" y="295.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">Event Stream / TCP</text>
-  <path d="M 1464 238 H 1546.475 Q 1554.475 238 1554.475 246" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1464 306 H 1546.475 Q 1554.475 306 1554.475 298" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1554.475 246 V 298" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1554.475 289 L 1632.025 289" stroke="#334155" stroke-width="1.6" fill="none" />
+  <circle cx="1250.1" cy="238" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
+  <rect x="1246.1" y="302" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
+  <rect x="1081.9" y="277" width="131.2" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
+  <text x="1147.5" y="289.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">Event Stream / TCP</text>
+  <path d="M 1464 238 H 1485.25 Q 1493.25 238 1493.25 246" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1464 306 H 1485.25 Q 1493.25 306 1493.25 298" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1493.25 246 V 298" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1493.25 289 L 1693.25 289" stroke="#334155" stroke-width="1.6" fill="none" />
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" rotate="auto" path="M 1554.475 289 L 1632.025 289"/>
+    <animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" rotate="auto" path="M 1493.25 289 L 1693.25 289"/>
   </circle>
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="-0.6s" repeatCount="indefinite" rotate="auto" path="M 1554.475 289 L 1632.025 289"/>
+    <animateMotion dur="2.4s" begin="-0.6s" repeatCount="indefinite" rotate="auto" path="M 1493.25 289 L 1693.25 289"/>
   </circle>
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" rotate="auto" path="M 1554.475 289 L 1632.025 289"/>
+    <animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" rotate="auto" path="M 1493.25 289 L 1693.25 289"/>
   </circle>
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="-1.8s" repeatCount="indefinite" rotate="auto" path="M 1554.475 289 L 1632.025 289"/>
+    <animateMotion dur="2.4s" begin="-1.8s" repeatCount="indefinite" rotate="auto" path="M 1493.25 289 L 1693.25 289"/>
   </circle>
-  <path d="M 1632.025 246 V 366" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1632.025 246 Q 1632.025 238 1640.025 238 H 1722.5" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1632.025 298 Q 1632.025 306 1640.025 306 H 1722.5" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1632.025 366 Q 1632.025 374 1640.025 374 H 1722.5" stroke="#334155" stroke-width="1.6" fill="none" />
-  <rect x="1525.475" y="234" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
-  <circle cx="1529.475" cy="306" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
+  <path d="M 1693.25 246 V 366" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1693.25 246 Q 1693.25 238 1701.25 238 H 1722.5" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1693.25 298 Q 1693.25 306 1701.25 306 H 1722.5" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1693.25 366 Q 1693.25 374 1701.25 374 H 1722.5" stroke="#334155" stroke-width="1.6" fill="none" />
+  <rect x="1464.25" y="234" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
+  <circle cx="1468.25" cy="306" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
   <path d="M 1593.25 284 L 1598.25 289 L 1593.25 294 L 1588.25 289 Z" stroke="#6d28d9" stroke-width="1.2" fill="#8b5cf6" />
-  <circle cx="1657.025" cy="238" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
-  <rect x="1653.025" y="302" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
-  <circle cx="1657.025" cy="374" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
-  <rect x="1505.25" y="266" width="176" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
-  <text x="1593.25" y="278.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">Change Data Capture (CDC)</text>
+  <circle cx="1718.25" cy="238" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
+  <rect x="1714.25" y="302" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
+  <circle cx="1718.25" cy="374" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
+  <rect x="1505.25" y="260" width="176" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
+  <text x="1593.25" y="272.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">Change Data Capture (CDC)</text>
 </svg>

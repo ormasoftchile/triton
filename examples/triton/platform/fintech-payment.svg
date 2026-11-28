@@ -184,19 +184,19 @@ OTHER DEALINGS IN THE FONT SOFTWARE. */
   <path d="M 260 238 H 287 Q 295 238 295 246" stroke="#334155" stroke-width="1.6" fill="none" />
   <path d="M 260 306 H 287 Q 295 306 295 314" stroke="#334155" stroke-width="1.6" fill="none" />
   <path d="M 260 374 H 287 Q 295 374 295 382" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 295 246 V 366" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 295 412 L 469.5 412" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 295 246 V 404" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 295 404 Q 295 412 303 412 H 469.5" stroke="#334155" stroke-width="1.6" fill="none" />
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" rotate="auto" path="M 295 412 L 469.5 412"/>
+    <animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" rotate="auto" path="M 295 404 Q 295 412 303 412 H 469.5"/>
   </circle>
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="-0.6s" repeatCount="indefinite" rotate="auto" path="M 295 412 L 469.5 412"/>
+    <animateMotion dur="2.4s" begin="-0.6s" repeatCount="indefinite" rotate="auto" path="M 295 404 Q 295 412 303 412 H 469.5"/>
   </circle>
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" rotate="auto" path="M 295 412 L 469.5 412"/>
+    <animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" rotate="auto" path="M 295 404 Q 295 412 303 412 H 469.5"/>
   </circle>
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="-1.8s" repeatCount="indefinite" rotate="auto" path="M 295 412 L 469.5 412"/>
+    <animateMotion dur="2.4s" begin="-1.8s" repeatCount="indefinite" rotate="auto" path="M 295 404 Q 295 412 303 412 H 469.5"/>
   </circle>
   <rect x="256" y="234" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
   <circle cx="260" cy="306" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
@@ -204,29 +204,29 @@ OTHER DEALINGS IN THE FONT SOFTWARE. */
   <rect x="313" y="408" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
   <circle cx="337" cy="412" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
   <circle cx="349" cy="412" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
-  <rect x="326.25" y="389" width="112" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
-  <text x="382.25" y="401.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">ISO 8583 / REST</text>
+  <rect x="326.25" y="383" width="112" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
+  <text x="382.25" y="395.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">ISO 8583 / REST</text>
   <path d="M 687.5 439 L 687.5 485" stroke="#334155" stroke-width="1.6" fill="none" />
   <circle r="4" fill="#334155">
     <animateMotion dur="1.6s" begin="0s" repeatCount="indefinite" rotate="auto" path="M 687.5 439 L 687.5 485"/>
   </circle>
   <path d="M 687.5 457 L 692.5 462 L 687.5 467 L 682.5 462 Z" stroke="#6d28d9" stroke-width="1.2" fill="#8b5cf6" />
-  <rect x="618.7" y="453" width="137.60000000000002" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
-  <text x="687.5" y="465.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">FedNow &amp; Card Rails</text>
-  <path d="M 905.5 412 L 1106 412" stroke="#334155" stroke-width="1.6" fill="none" />
+  <rect x="618.7" y="433" width="137.60000000000002" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
+  <text x="687.5" y="445.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">FedNow &amp; Card Rails</text>
+  <path d="M 905.5 412 H 1098 Q 1106 412 1106 404" stroke="#334155" stroke-width="1.6" fill="none" />
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" rotate="auto" path="M 905.5 412 L 1106 412"/>
+    <animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" rotate="auto" path="M 905.5 412 H 1098 Q 1106 412 1106 404"/>
   </circle>
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="-0.6s" repeatCount="indefinite" rotate="auto" path="M 905.5 412 L 1106 412"/>
+    <animateMotion dur="2.4s" begin="-0.6s" repeatCount="indefinite" rotate="auto" path="M 905.5 412 H 1098 Q 1106 412 1106 404"/>
   </circle>
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" rotate="auto" path="M 905.5 412 L 1106 412"/>
+    <animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" rotate="auto" path="M 905.5 412 H 1098 Q 1106 412 1106 404"/>
   </circle>
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="-1.8s" repeatCount="indefinite" rotate="auto" path="M 905.5 412 L 1106 412"/>
+    <animateMotion dur="2.4s" begin="-1.8s" repeatCount="indefinite" rotate="auto" path="M 905.5 412 H 1098 Q 1106 412 1106 404"/>
   </circle>
-  <path d="M 1106 246 V 366" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1106 246 V 404" stroke="#334155" stroke-width="1.6" fill="none" />
   <path d="M 1106 246 Q 1106 238 1114 238 H 1141" stroke="#334155" stroke-width="1.6" fill="none" />
   <path d="M 1106 314 Q 1106 306 1114 306 H 1141" stroke="#334155" stroke-width="1.6" fill="none" />
   <path d="M 1106 382 Q 1106 374 1114 374 H 1141" stroke="#334155" stroke-width="1.6" fill="none" />
@@ -235,8 +235,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE. */
   <rect x="949.5" y="408" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
   <circle cx="1124" cy="306" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
   <rect x="1120" y="370" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
-  <rect x="936.95" y="389" width="137.60000000000002" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
-  <text x="1005.75" y="401.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">mTLS / Double-Entry</text>
+  <rect x="936.95" y="383" width="137.60000000000002" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
+  <text x="1005.75" y="395.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">mTLS / Double-Entry</text>
   <path d="M 687.5 535 V 559" stroke="#334155" stroke-width="1.6" fill="none" />
   <path d="M 545.5 559 H 829.5" stroke="#334155" stroke-width="1.6" fill="none" />
   <path d="M 545.5 559 Q 537.5 559 537.5 567 V 575" stroke="#334155" stroke-width="1.6" fill="none" />

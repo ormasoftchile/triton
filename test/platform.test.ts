@@ -1,7 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { parsePlatform } from '../src/diagrams/triton/platform/parser.js';
-import { layoutPlatform } from '../src/diagrams/triton/platform/layout.js';
+import {
+  collectObstacles,
+  layoutPlatform,
+} from '../src/diagrams/triton/platform/layout.js';
 import { lintPlatform } from '../src/diagrams/triton/platform/lint.js';
 import { defaultTheme } from '../src/theme/preset.js';
 import { renderSync, lintDiagram } from '../src/frontend/index.js';
@@ -433,5 +436,116 @@ platform "Valid Connected Diagram"
     const diagnostics = lintDiagram(validDiag);
     const errors = diagnostics.filter((d) => d.severity === 'error');
     expect(errors).toHaveLength(0);
+  });
+
+  // Regression: label badges are opaque, so a badge sitting on a wire hides the
+  // wire and makes both the connector and the badge borders look cut.
+  const labeledMesh = `
+platform "Badge Clearance Mesh"
+  legend
+    square prompt "Prompt" #3b82f6
+    circle tool "Tool" #10b981
+    diamond ctx "Context" #8b5cf6
+  end
+
+  tier sources "SOURCES"
+    card s1 "Source One" [Alpha]
+    card s2 "Source Two" [Beta]
+    card s3 "Source Three" [Gamma]
+  end
+
+  tier core "CORE"
+    card planner "Planner" [ReAct Loop]
+  end
+
+  tier tools "TOOLS"
+    card t1 "Tool One" [Runner]
+    card t2 "Tool Two" [Runner]
+    card t3 "Tool Three" [Runner]
+    card t4 "Tool Four" [Runner]
+  end
+
+  tier models "MODELS"
+    card m1 "Model One" [LLM]
+    card m2 "Model Two" [Vector DB]
+    card m3 "Model Three" [Graph]
+    card m4 "Model Four" [Cache]
+  end
+
+  bus sources -->|"Prompts & Context"| planner @anim:stream
+  bus planner -->|"Tool Execution"| tools @anim:stream
+  bus tools -->|"Inference & Embeddings"| models @anim:stream
+`;
+
+  it('keeps bus label badges clear of every wire, bead, and card', () => {
+    const doc = parsePlatform(labeledMesh);
+    const { scene } = layoutPlatform(doc);
+
+    const badges = scene.elements.filter(
+      (el) => el.type === 'rect' && el.rx === 4 && el.bounds.height === 18,
+    );
+    expect(badges.length).toBeGreaterThanOrEqual(3);
+
+    for (let i = 0; i < scene.elements.length; i++) {
+      const el = scene.elements[i]!;
+      if (el.type !== 'rect' || el.rx !== 4 || el.bounds.height !== 18) continue;
+      // Everything drawn before this badge is what it had to avoid.
+      const obstacles = collectObstacles(scene.elements.slice(0, i), 0);
+      const b = el.bounds;
+      for (const o of obstacles) {
+        const overlaps =
+          b.x < o.x + o.width &&
+          b.x + b.width > o.x &&
+          b.y < o.y + o.height &&
+          b.y + b.height > o.y;
+        expect(
+          overlaps,
+          `badge at (${b.x}, ${b.y}) covers an obstacle at (${o.x}, ${o.y}, ${o.width}x${o.height})`,
+        ).toBe(false);
+      }
+    }
+  });
+
+  it('connects the fan-in trunk to the ingress corner without gaps', () => {
+    // Target sits below every source, so the ingress corners off the bottom of
+    // the gather trunk — the spot where gaps and dangling stubs used to appear.
+    const fanIn = `
+platform "Fan-In Continuity"
+  tier sources "SOURCES"
+    card s1 "Source One"
+    card s2 "Source Two"
+  end
+
+  tier core "CORE"
+    card pad1 "Padding One"
+    card pad2 "Padding Two"
+    card planner "Planner"
+  end
+
+  bus s1, s2 -->|"Prompts & Context"| planner @anim:stream
+`;
+    const doc = parsePlatform(fanIn);
+    const { scene } = layoutPlatform(doc);
+
+    const trunk = scene.elements.find(
+      (el) => el.type === 'path' && /^M [\d.]+ [\d.]+ V [\d.]+$/.test(el.d),
+    );
+    const ingress = scene.elements.find(
+      (el) => el.type === 'path' && el.d.includes('Q') && /H [\d.]+$/.test(el.d),
+    );
+    expect(trunk).toBeDefined();
+    expect(ingress).toBeDefined();
+    if (trunk?.type !== 'path' || ingress?.type !== 'path') return;
+
+    const trunkEnd = trunk.d.match(/^M ([\d.]+) ([\d.]+) V ([\d.]+)$/);
+    const ingressStart = ingress.d.match(/^M ([\d.]+) ([\d.]+)/);
+    expect(trunkEnd).not.toBeNull();
+    expect(ingressStart).not.toBeNull();
+    if (!trunkEnd || !ingressStart) return;
+
+    // The trunk must run right up to where the ingress starts, so the gather
+    // corner is continuous instead of showing a dangling stub or a gap.
+    expect(trunkEnd[1]).toBe(ingressStart[1]);
+    expect(trunkEnd[3]).toBe(ingressStart[2]);
   });
 });

@@ -200,19 +200,19 @@ OTHER DEALINGS IN THE FONT SOFTWARE. */
   <path d="M 260 238 H 287 Q 295 238 295 246" stroke="#334155" stroke-width="1.6" fill="none" />
   <path d="M 260 306 H 287 Q 295 306 295 314" stroke="#334155" stroke-width="1.6" fill="none" />
   <path d="M 260 374 H 287 Q 295 374 295 382" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 295 246 V 366" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 295 412 L 482.5 412" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 295 246 V 404" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 295 404 Q 295 412 303 412 H 482.5" stroke="#334155" stroke-width="1.6" fill="none" />
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" rotate="auto" path="M 295 412 L 482.5 412"/>
+    <animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" rotate="auto" path="M 295 404 Q 295 412 303 412 H 482.5"/>
   </circle>
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="-0.6s" repeatCount="indefinite" rotate="auto" path="M 295 412 L 482.5 412"/>
+    <animateMotion dur="2.4s" begin="-0.6s" repeatCount="indefinite" rotate="auto" path="M 295 404 Q 295 412 303 412 H 482.5"/>
   </circle>
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" rotate="auto" path="M 295 412 L 482.5 412"/>
+    <animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" rotate="auto" path="M 295 404 Q 295 412 303 412 H 482.5"/>
   </circle>
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="-1.8s" repeatCount="indefinite" rotate="auto" path="M 295 412 L 482.5 412"/>
+    <animateMotion dur="2.4s" begin="-1.8s" repeatCount="indefinite" rotate="auto" path="M 295 404 Q 295 412 303 412 H 482.5"/>
   </circle>
   <rect x="256" y="234" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
   <circle cx="260" cy="306" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
@@ -220,8 +220,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE. */
   <rect x="313" y="408" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
   <circle cx="337" cy="412" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
   <circle cx="349" cy="412" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
-  <rect x="326.35" y="389" width="124.80000000000001" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
-  <text x="388.75" y="401.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">Prompts &amp; Context</text>
+  <rect x="326.35" y="383" width="124.80000000000001" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
+  <text x="388.75" y="395.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">Prompts &amp; Context</text>
   <path d="M 894.5 412 L 1101.5 412" stroke="#334155" stroke-width="1.6" fill="none" />
   <circle r="4" fill="#334155">
     <animateMotion dur="1.6s" begin="0s" repeatCount="indefinite" rotate="auto" path="M 894.5 412 L 1101.5 412"/>
@@ -236,40 +236,40 @@ OTHER DEALINGS IN THE FONT SOFTWARE. */
   <rect x="938.5" y="408" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
   <circle cx="1119.5" cy="306" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
   <rect x="1115.5" y="370" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
-  <rect x="926" y="389" width="144" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
-  <text x="998" y="401.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">Tool Execution (MCP)</text>
-  <path d="M 1346.5 238 H 1422.15 Q 1430.15 238 1430.15 246" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1346.5 306 H 1422.15 Q 1430.15 306 1430.15 314" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1346.5 374 H 1422.15 Q 1430.15 374 1430.15 366" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1346.5 442 H 1422.15 Q 1430.15 442 1430.15 434" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1430.15 246 V 434" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1430.15 340 L 1501.85 340" stroke="#334155" stroke-width="1.6" fill="none" />
+  <rect x="926" y="383" width="144" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
+  <text x="998" y="395.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">Tool Execution (MCP)</text>
+  <path d="M 1346.5 238 H 1367.6 Q 1375.6 238 1375.6 246" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1346.5 306 H 1367.6 Q 1375.6 306 1375.6 314" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1346.5 374 H 1367.6 Q 1375.6 374 1375.6 366" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1346.5 442 H 1367.6 Q 1375.6 442 1375.6 434" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1375.6 246 V 434" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1375.6 340 L 1556.4 340" stroke="#334155" stroke-width="1.6" fill="none" />
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" rotate="auto" path="M 1430.15 340 L 1501.85 340"/>
+    <animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" rotate="auto" path="M 1375.6 340 L 1556.4 340"/>
   </circle>
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="-0.6s" repeatCount="indefinite" rotate="auto" path="M 1430.15 340 L 1501.85 340"/>
+    <animateMotion dur="2.4s" begin="-0.6s" repeatCount="indefinite" rotate="auto" path="M 1375.6 340 L 1556.4 340"/>
   </circle>
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" rotate="auto" path="M 1430.15 340 L 1501.85 340"/>
+    <animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" rotate="auto" path="M 1375.6 340 L 1556.4 340"/>
   </circle>
   <circle r="3.2" fill="#334155" opacity="0.9">
-    <animateMotion dur="2.4s" begin="-1.8s" repeatCount="indefinite" rotate="auto" path="M 1430.15 340 L 1501.85 340"/>
+    <animateMotion dur="2.4s" begin="-1.8s" repeatCount="indefinite" rotate="auto" path="M 1375.6 340 L 1556.4 340"/>
   </circle>
-  <path d="M 1501.85 246 V 434" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1501.85 246 Q 1501.85 238 1509.85 238 H 1585.5" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1501.85 314 Q 1501.85 306 1509.85 306 H 1585.5" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1501.85 366 Q 1501.85 374 1509.85 374 H 1585.5" stroke="#334155" stroke-width="1.6" fill="none" />
-  <path d="M 1501.85 434 Q 1501.85 442 1509.85 442 H 1585.5" stroke="#334155" stroke-width="1.6" fill="none" />
-  <rect x="1401.15" y="234" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
-  <circle cx="1405.15" cy="306" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
-  <rect x="1401.15" y="370" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
-  <circle cx="1405.15" cy="442" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
+  <path d="M 1556.4 246 V 434" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1556.4 246 Q 1556.4 238 1564.4 238 H 1585.5" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1556.4 314 Q 1556.4 306 1564.4 306 H 1585.5" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1556.4 366 Q 1556.4 374 1564.4 374 H 1585.5" stroke="#334155" stroke-width="1.6" fill="none" />
+  <path d="M 1556.4 434 Q 1556.4 442 1564.4 442 H 1585.5" stroke="#334155" stroke-width="1.6" fill="none" />
+  <rect x="1346.6" y="234" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
+  <circle cx="1350.6" cy="306" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
+  <rect x="1346.6" y="370" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
+  <circle cx="1350.6" cy="442" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
   <path d="M 1466 335 L 1471 340 L 1466 345 L 1461 340 Z" stroke="#6d28d9" stroke-width="1.2" fill="#8b5cf6" />
-  <circle cx="1526.85" cy="238" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
-  <rect x="1522.85" y="302" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
-  <circle cx="1526.85" cy="374" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
-  <rect x="1522.85" y="438" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
-  <rect x="1387.6" y="317" width="156.8" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
-  <text x="1466" y="329.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">Inference &amp; Embeddings</text>
+  <circle cx="1581.4" cy="238" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
+  <rect x="1577.4" y="302" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
+  <circle cx="1581.4" cy="374" r="4" fill="#10b981" stroke="#047857" stroke-width="1.2" />
+  <rect x="1577.4" y="438" width="8" height="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2" rx="1.5" />
+  <rect x="1387.6" y="311" width="156.8" height="18" fill="#FFFFFF" stroke="#899796" stroke-width="1.2" rx="4" />
+  <text x="1466" y="323.5" font-size="9.5" font-family="&quot;Source Sans 3&quot;, &quot;Segoe UI&quot;, sans-serif" fill="#20282B" text-anchor="middle" font-weight="bold">Inference &amp; Embeddings</text>
 </svg>

@@ -6,7 +6,7 @@ import type {
   PlatformBus,
 } from './ir.js';
 import type { LayoutResult, Rect } from '../../../contracts/index.js';
-import { layoutPlatform } from './layout.js';
+import { layoutPlatform, pathObstacleBoxes } from './layout.js';
 
 export interface PlatformDiagnostic {
   readonly rule:
@@ -32,7 +32,8 @@ function intersects(a: Rect, b: Rect, margin = 0): boolean {
  * Lints a PlatformDocument and its corresponding layout for:
  * 1. Unmatched Bus Endpoints: Typos in card, box, or tier IDs.
  * 2. Dangling Nodes: Cards that have 0 incoming and 0 outgoing buses.
- * 3. Visual Collisions: AABB overlap between bus label badges and card boundaries.
+ * 3. Visual Collisions: AABB overlap between bus label badges and card boundaries
+ *    or connector wires (an opaque badge over a wire makes both look cut).
  */
 export function lintPlatform(
   doc: PlatformDocument,
@@ -199,10 +200,17 @@ export function lintPlatform(
     }
   }
 
-  // 4. Visual Collisions (AABB detection between badges and cards)
+  // 4. Visual Collisions (AABB detection between badges and cards/wires)
   const cardBounds = Array.from(allCardIds)
     .map((id) => layout.anchors[id]?.bounds)
     .filter((b): b is Rect => Boolean(b));
+
+  const wireBounds: Rect[] = [];
+  for (const el of layout.scene.elements) {
+    if (el.type === 'path') {
+      wireBounds.push(...pathObstacleBoxes(el.d, el.strokeWidth / 2));
+    }
+  }
 
   for (const el of layout.scene.elements) {
     // Platform bus badges are rects with rx: 4, height: 18
@@ -214,6 +222,15 @@ export function lintPlatform(
             rule: 'badge-collision',
             severity: 'warning',
             message: `Bus badge at (${badge.x}, ${badge.y}) collides with card at (${card.x}, ${card.y}).`,
+          });
+        }
+      }
+      for (const wire of wireBounds) {
+        if (intersects(badge, wire, 2)) {
+          diagnostics.push({
+            rule: 'badge-collision',
+            severity: 'warning',
+            message: `Bus badge at (${badge.x}, ${badge.y}) covers a connector wire — the wire and badge borders look cut.`,
           });
         }
       }
